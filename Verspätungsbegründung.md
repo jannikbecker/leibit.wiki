@@ -1,8 +1,8 @@
-Das Fenster *Verspätungsbegründung* kann nur aus anderen Fenstern heraus aufgerufen werden, z.B. aus der [Zugfahrtinformation](zfi.md) oder dem [Zuglauf](zuglauf.md).
+Das Fenster *Verspätungsbegründung* kann nur aus anderen Fenstern heraus aufgerufen werden, z.B. aus der [[Zugfahrtinformation|Zugfahrtinformation (ZFI)]] oder dem [[Zuglauf]].
 
 [[img/delay.png]]
 
-Die Verspätungsbegründung kann in den [Einstellungen](einstellungen.md) aktiviert oder deaktiviert werden. Bei aktiver Verspätungsbegründung müssen alle Verspätungen ab der eingestellten Minutenzahl (Standard: 3 Minuten) begründet werden.
+Die Verspätungsbegründung kann in den [[Einstellungen]] aktiviert oder deaktiviert werden. Bei aktiver Verspätungsbegründung müssen alle Verspätungen ab der eingestellten Minutenzahl (Standard: 3 Minuten) begründet werden.
 
 # Wie entstehen Verspätungen?
 Verspätungen müssen begründet werden, wenn ein Zug mit einer größeren Verspätung in einem Bahnhof ankommt, als er im letzten abgefahren ist, oder er einen Bahnhof mit einer größeren Verspätung verlässt, als er dort angekommen ist. Hierzu ein Beispiel:
@@ -24,10 +24,10 @@ In diesem Beispiel wird angenommen, dass Verspätungen ab 3 Minuten begründet w
 - In Bahnhof C ist der Zug mit 3 Minuten Verspätung angekommen und 6 Minuten zu spät abgefahren. Daraus ergeben sich 3 Minuten Verspätung, die durch den özF des Bahnhof C zu begründen sind.
 
 # Wie werden Verspätungen begründet?
-Das Fenster *Verspätungsbegründung* zeigt alle entstandenen begründungspflichtigen Verspätungen eines Zuges an, die im eigenen Stellbereich (gemäß [Aufschaltbereich](aufschaltbereich.md)) entstanden sind. Jede Verspätung muss einzeln begründet werden. Dazu steht eine Liste von möglichen Gründen zur Verfügung, von denen einer ausgewählt werden muss. Ist ein anderer Zug für die Verspätung verantwortlich (z.B. bei einer Überholung), kann die Zugnummer dieses Zuges im Feld *Wegen* eingetragen werden. Durch Klick auf *Speichern* wird der Verspätungsgrund gespeichert.
+Das Fenster *Verspätungsbegründung* zeigt alle entstandenen begründungspflichtigen Verspätungen eines Zuges an, die im eigenen Stellbereich (gemäß [[Aufschaltbereich]]) entstanden sind. Jede Verspätung muss einzeln begründet werden. Dazu steht eine Liste von möglichen Gründen zur Verfügung, von denen einer ausgewählt werden muss. Ist ein anderer Zug für die Verspätung verantwortlich (z.B. bei einer Überholung), kann die Zugnummer dieses Zuges im Feld *Wegen* eingetragen werden. Durch Klick auf *Speichern* wird der Verspätungsgrund gespeichert.
 
 # Plausibilitätsprüfung
-Die Plausibilitätsprüfung kann in den [Einstellungen](einstellungen.md) aktiviert oder deaktiviert werden. Bei aktiver Plausibilitätsprüfung wird geprüft, ob der als ursächlich angegebene Zug auch tatsächlich als Verursacher infrage kommt. Damit sollen u.a. Tippfehler (etwa Zahlendreher bei der Zugnummer) verhindert werden. Folgende Dinge werden geprüft:
+Die Plausibilitätsprüfung kann in den [[Einstellungen]] aktiviert oder deaktiviert werden. Bei aktiver Plausibilitätsprüfung wird geprüft, ob der als ursächlich angegebene Zug auch tatsächlich als Verursacher infrage kommt. Damit sollen u.a. Tippfehler (etwa Zahlendreher bei der Zugnummer) verhindert werden. Folgende Dinge werden geprüft:
 
 - Gibt es die angegebene Zugnummer überhaupt?
 - Hat der Zug die Betriebsstelle, in der die Verspätung entstanden ist, überhaupt durchfahren?
@@ -36,4 +36,4 @@ Die Plausibilitätsprüfung kann in den [Einstellungen](einstellungen.md) aktivi
 Schlägt eine der Prüfungen fehl, wird die Verspätungsbegründung abgelehnt und nicht gespeichert.
 
 # Übertragung des Verspätungsgrundes an verbundene ESTW
-Damit in einer Online-Session auch die benachbarten Fdl den Verspätungsgrund in ihrem LeiBIT sehen können, besteht die Möglichkeit, diesen per *ESTWonline* an alle verbundenen Simulationen zu übertragen. Dafür muss das LeiBIT auf demselben Rechner laufen wie die Simulation selbst, da die Daten über das *ESTWonline* des Stellwerks übertragen werden. Aus diesem Grund muss diese Option in den [Einstellungen](einstellungen.md) explizit aktiviert werden.
+Damit in einer Online-Session auch die benachbarten Fdl den Verspätungsgrund in ihrem LeiBIT sehen können, besteht die Möglichkeit, diesen per *ESTWonline* an alle verbundenen Simulationen zu übertragen. Dafür muss das LeiBIT auf demselben Rechner laufen wie die Simulation selbst, da die Daten über das *ESTWonline* des Stellwerks übertragen werden. Aus diesem Grund muss diese Option in den [[Einstellungen]] explizit aktiviert werden.
