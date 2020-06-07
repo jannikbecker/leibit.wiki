@@ -1,4 +1,4 @@
-Das Fenster *Zugfahrtinformation* kann über den Menüpunkt *Fenster > Zugfahrtinformation (ZFI)* oder durch Klick auf den Button ![ZFI Button](../Leibit.Client.WPF/Resources/Images/zfi.png) geöffnet werden.
+Das Fenster *Zugfahrtinformation* kann über den Menüpunkt *Fenster > Zugfahrtinformation (ZFI)* oder durch Klick auf den Button ![ZFI Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/zfi.png) geöffnet werden.
 
 [[img/zfi.png]]
 
@@ -21,14 +21,14 @@ In der Tabelle werden alle Züge angezeigt, die sich im Zulauf einer Betriebsste
 - **Gleis:** Planmäßige Gleisnummer
 - **Abw. Gleis:** Fährt ein Zug außerplanmäßig auf einem anderen Gleis, wird hier die tatsächliche Gleisnummer angezeigt.
 
-Die angezeigten Betriebsstellen lassen sich im Fenster [Aufschaltbereich](aufschaltbereich.md) festlegen. Es werden alle Züge angezeigt, die sich aktuell im Stellbereich der eigenen oder einer verbundenen Simulation befinden und die jeweilige Betriebsstelle noch nicht durchfahren haben. Ein Zug verschwindet aus der Übersicht, sobald er die nächste Betriebsstelle erreicht hat oder den Stellbereich verlassen hat.
+Die angezeigten Betriebsstellen lassen sich im Fenster [[Aufschaltbereich]] festlegen. Es werden alle Züge angezeigt, die sich aktuell im Stellbereich der eigenen oder einer verbundenen Simulation befinden und die jeweilige Betriebsstelle noch nicht durchfahren haben. Ein Zug verschwindet aus der Übersicht, sobald er die nächste Betriebsstelle erreicht hat oder den Stellbereich verlassen hat.
 
-Das Layout der Tabelle lässt sich konfigurieren (siehe [Anpassen des Tabellenlayouts](tabellen.md)). Durch Doppelklick auf eine Zeile kann das [Zuglauf](zuglauf.md) Fenster geöffnet werden. Wird auf die Spalte *öAno* doppelt geklickt, öffnet sich das Fenster [örtliche Anordnungen](oeano.md). Wenn eine unbegründete Verspätung vorliegt (Spalte *Vsp* = "U") kann durch Doppelklick auf das "U" das Fenster [Verspätungsbegründung](verspaetung.md) geöffnet werden.
+Das Layout der Tabelle lässt sich konfigurieren (siehe [[Anpassen des Tabellenlayouts]]). Durch Doppelklick auf eine Zeile kann das [[Zuglauf]] Fenster geöffnet werden. Wird auf die Spalte *öAno* doppelt geklickt, öffnet sich das Fenster [[örtliche Anordnungen]]. Wenn eine unbegründete Verspätung vorliegt (Spalte *Vsp* = "U") kann durch Doppelklick auf das "U" das Fenster [[Verspätungsbegründung]] geöffnet werden.
 
 # Zugstatus
 Die Spalte *Zugstatus* kann insgesamt vier verschiedene Status annehmen:
 
 - **an:** Dieser Status tritt nur in Bahnhöfen oder Haltepunkten auf. Er besagt, dass der Zug sich gerade in dem angegeben Bahnhof befindet und bspw. am Bahnsteig steht. Bei Abzweig- und Überleitstellen kommt der Status *an* nicht vor.
-- **fertig:** Wie beim Status *an* befindet sich der Zug in einem Bahnhof. In der Realität kann ein Tf seinen Zug am Startbahnhof fertig melden. In der Simulation kann diese Fertigmeldung automatisch erfolgen. Ab einer bestimmten Anzahl von Minuten vor der planmäßigen Abfahrt wechselt der Zugstatus dann auf *fertig* und die Spalten *ZN*, *Akt. Betriebsstelle* und werden grün hinterlegt. Diese Funktion kann in den [Einstellungen](Einstellungen) aktiviert oder ausgeschaltet werden. Dort kann außerdem die Anzahl von Minuten festgelegt werden, ab der der Zugstatus auf *fertig* wechselt. Der Zugstatus *fertig* tritt nur an Startbahnhöfen auf.
+- **fertig:** Wie beim Status *an* befindet sich der Zug in einem Bahnhof. In der Realität kann ein Tf seinen Zug am Startbahnhof fertig melden. In der Simulation kann diese Fertigmeldung automatisch erfolgen. Ab einer bestimmten Anzahl von Minuten vor der planmäßigen Abfahrt wechselt der Zugstatus dann auf *fertig* und die Spalten *ZN*, *Akt. Betriebsstelle* und werden grün hinterlegt. Diese Funktion kann in den [[Einstellungen]] aktiviert oder ausgeschaltet werden. Dort kann außerdem die Anzahl von Minuten festgelegt werden, ab der der Zugstatus auf *fertig* wechselt. Der Zugstatus *fertig* tritt nur an Startbahnhöfen auf.
 - **ab:** Der Zug hat die angegebene Betriebsstelle verlassen bzw. ist dort durchgefahren und befindet sich nun auf der freien Strecke.
 - **beendet:** Der Zug hat die aktuelle Betriebsstelle (Spalte *Btrst*) gerade durchfahren und befindet sich auf der freien Strecke. Sobald der Zug den nächsten Bahnhof erreicht hat, verschwindet die Zeile aus der Übersicht.
