@@ -1,4 +1,4 @@
-Das Fenster *Bahnhofsfahrordnung* kann über den Menüpunkt *Fenster > Bahnhofsfahrordnung (BFO)* oder durch Klick auf den Button ![BFO Button](../Leibit.Client.WPF/Resources/Images/bfo.png) geöffnet werden. Es ist jeweils eine Betriebsstelle auszuwählen, für die die BFO angezeigt werden soll.
+Das Fenster *Bahnhofsfahrordnung* kann über den Menüpunkt *Fenster > Bahnhofsfahrordnung (BFO)* oder durch Klick auf den Button ![BFO Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/bfo.png) geöffnet werden. Es ist jeweils eine Betriebsstelle auszuwählen, für die die BFO angezeigt werden soll.
 
 [[img/bfo.png]]
 
@@ -15,4 +15,4 @@ Die BFO ist eine tabellarische Darstellung der Fahrpläne aller Züge in einer B
 - **(Grund):** Falls für die Verspätung eine Begründung vorliegt, wird diese hier angezeigt.
 - **Bemerkungen:** Bemerkungen zu dem Zug für die jeweilige Betriebsstelle, z.B. in welche Richtung er fahren soll
 
-Das Layout der Tabelle lässt sich konfigurieren (siehe [Anpassen des Tabellenlayouts](tabellen.md)). Durch Doppelklick auf eine Zeile kann das [Zuglauf](zuglauf.md) Fenster geöffnet werden.
+Das Layout der Tabelle lässt sich konfigurieren (siehe [[Anpassen des Tabellenlayouts]]). Durch Doppelklick auf eine Zeile kann das [[Zuglauf]] Fenster geöffnet werden.
