@@ -1,4 +1,4 @@
-Die Layouts aller Tabellen können angepasst und frei konfiguriert werden. Im Folgenden wird erklärt, welche Anpassungen möglich sind. Solch konfigurierbare Tabellen finden sich aktuell in den Fenstern [[Zugfahrtinformation|Zugfahrtinformation (ZFI)]], [[Bahnhofsfahrordnung|Bahnhofsfahrordnung(BFO)]] und [[Systemstatus]].
+Die Layouts aller Tabellen können angepasst und frei konfiguriert werden. Im Folgenden wird erklärt, welche Anpassungen möglich sind. Solch konfigurierbare Tabellen finden sich aktuell in den Fenstern [[Zugfahrtinformation|Zugfahrtinformation (ZFI)]], [[Bahnhofsfahrordnung|Bahnhofsfahrordnung (BFO)]] und [[Systemstatus]].
 
 # Änderung der Spaltenreihenfolge
 Die Reihenfolge der Spalten kann per "Drag&Drop" geändert werden.
