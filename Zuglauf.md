@@ -1,8 +1,8 @@
-Das Fenster *Zuglauf* kann durch Klick auf den Button ![Zuglauf Button](../Leibit.Client.WPF/Resources/Images/train_schedule.png) oder aus verschiedenen anderen Fenstern heraus geöffnet werden.
+Das Fenster *Zuglauf* kann durch Klick auf den Button ![Zuglauf Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/train_schedule.png) oder aus verschiedenen anderen Fenstern heraus geöffnet werden.
 
 [[img/zuglauf.png]]
 
-Es werden alle Betriebsstellen gemäß Fahrplan dargestellt. In den [Einstellungen](einstellungen.md) kann festgelegt werden, ob alle bekannten Betriebsstellen angezeigt werden sollen oder nur diejenigen des eigenen Stellbereichs (gemäß Auswahl im Fenster [Aufschaltbereich](aufschaltbereich.md)). Für jede Betriebsstelle werden folgende Informationen dargestellt:
+Es werden alle Betriebsstellen gemäß Fahrplan dargestellt. In den [[Einstellungen]] kann festgelegt werden, ob alle bekannten Betriebsstellen angezeigt werden sollen oder nur diejenigen des eigenen Stellbereichs (gemäß Auswahl im Fenster [[Aufschaltbereich]]). Für jede Betriebsstelle werden folgende Informationen dargestellt:
 
 - Die planmäßigen Ankunfts- und Abfahrtzeiten des Zuges
 - Die erwartete Verspätung
@@ -10,7 +10,7 @@ Es werden alle Betriebsstellen gemäß Fahrplan dargestellt. In den [Einstellung
 - Ggf. vorhandene Bemerkungen im Fahrplan
 - Das planmäßige und (wenn abweichend) tatsächliche Gleis
 
-Sind in einem Bahnhof örtliche Anordnungen für den Zug vorhanden, wird das Symbol ![öAno Button](../Leibit.Client.WPF/Resources/Images/local_orders.png) angezeigt. Durch Klick auf dieses Symbol öffnet sich das Fenster [örtliche Anordnungen](oeano.md).
+Sind in einem Bahnhof örtliche Anordnungen für den Zug vorhanden, wird das Symbol ![öAno Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/local_orders.png) angezeigt. Durch Klick auf dieses Symbol öffnet sich das Fenster [[örtliche Anordnungen]].
 
 Die Linie auf der linken Seite symbolisiert den Fahrtverlauf des Zuges. Die rot markierte Strecke wurde bereits zurückgelegt, während die schwarz dargestellte Strecke noch vor dem Zug liegt. Die Darstellung in obigem Bild zeigt, dass der Zug sich gerade im Bahnhof *Bremen-Oberneuland* befindet, diesen aber noch nicht verlassen hat.
 
@@ -18,7 +18,7 @@ In folgendem Bild hat der Zug den Bahnhof *Ottersberg* verlassen und befindet si
 
 [[img/zuglauf_ab.png]]
 
-Im Bahnhof *Ottersberg* ist eine Verspätung von 3 Minuten entstanden, die begründet werden muss. Durch Klick auf den Link öffnet sich das Fenster [Verspätungsbegründung](verspaetung.md). Ist die Verspätung begründet worden, wird der Grund angezeigt:
+Im Bahnhof *Ottersberg* ist eine Verspätung von 3 Minuten entstanden, die begründet werden muss. Durch Klick auf den Link öffnet sich das Fenster [[Verspätungsbegründung]]. Ist die Verspätung begründet worden, wird der Grund angezeigt:
 
 [[img/zuglauf_delay.png]]
 
