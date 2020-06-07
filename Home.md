@@ -21,7 +21,7 @@ Folgende Fenster stehen aktuell zur Verfügung. Für eine Detailbeschreibung bit
 - [[Einstellungen]]
 
 # Neues Spiel beginnen
-Über den Menüpunkt *Datei > Neu* kann ein neuer Spielstand erzeugt werden. Alternativ kann auch der Button ![Neu Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/new.png) betätigt werden. Beim Starten eines neuen Spiels muss immer der jeweilige Bereich angegeben werden. Simuliert man bspw. gerade eine Schicht in Bremen Hbf, sollte der Bereich *Norddeutschland* ausgewählt werden. Nach dem Start eines neuen Spiels wird das Fenster [Aufschaltbereich](aufschaltbereich.md) geöffnet.
+Über den Menüpunkt *Datei > Neu* kann ein neuer Spielstand erzeugt werden. Alternativ kann auch der Button ![Neu Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/new.png) betätigt werden. Beim Starten eines neuen Spiels muss immer der jeweilige Bereich angegeben werden. Simuliert man bspw. gerade eine Schicht in Bremen Hbf, sollte der Bereich *Norddeutschland* ausgewählt werden. Nach dem Start eines neuen Spiels wird das Fenster [[Aufschaltbereich]] geöffnet.
 
 # Spielstände speichern
 Um ein begonnenes Spiel zu speichern, können der Menüpunkt *Datei > Speichern* oder der Button ![Speichern Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/save.png) bedient werden. Hat man zuvor einen Spielstand geladen, wird dieser überschrieben. Ist dies nicht gewünscht, kann man stattdessen den Menüpunkt *Datei > Speichern unter...* wählen und einen Speicherort für den neuen Spielstand angeben. Hat man hingegen keinen Spielstand geladen, öffnet sich ebenfalls ein Dialog zur Auswahl des Speicherortes.
