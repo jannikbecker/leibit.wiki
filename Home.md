@@ -41,4 +41,4 @@ Um ein begonnenes Spiel zu speichern, können der Menüpunkt *Datei > Speichern*
 - Der Menüpunkt *Fenster > Alle Fenster schließen* schließt alle geöffneten Fenster, sodass man wieder eine leere Oberfläche hat.
 - Der Menüpunkt *Hilfe > Bedienungsanleitung öffnen* öffnet diese Dokumentation in einem Webbrowser.
 - Der Menüpunkt *Hilfe > Schnellstartanleitung öffnen* öffnet die [[Schnellstartanleitung]] in einem Webbrowser.
-- Der Menüpunkt *Hilfe > Über LeiBIT* öffnet ein Fenster mit allgemeinen Information zum Programm, wie bspw. der Versionnummer.
+- Der Menüpunkt *Hilfe > Über LeiBIT* öffnet ein Fenster mit allgemeinen Information zum Programm, wie bspw. der Versionsnummer.
