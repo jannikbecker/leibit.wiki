@@ -39,3 +39,6 @@ Um ein begonnenes Spiel zu speichern, können der Menüpunkt *Datei > Speichern*
 - Über den Menüpunkt *Fenster > Systemstatus* wird das Fenster [[Systemstatus]] geöffnet.
 - Der Menüpunkt *Fenster > Layout speichern* speichert die Layoutinformationen aller geöffneten Fenster. Dazu gehören Spaltenbreiten, die Reihenfolge und Sortierung von Spalten sowie ggf. Gruppierungen. Gegenwärtig betrifft dies die Fenster [[Zugfahrtinformation (ZFI)]], [[Bahnhofsfahrordnung (BFO)]] sowie [[Systemstatus]]. Werden diese Fenster geschlossen und erneut geöffnet, sieht das Layout genauso aus wie vorher. Weitere Details [[hier|Anpassen des Tabellenlayouts]].
 - Der Menüpunkt *Fenster > Alle Fenster schließen* schließt alle geöffneten Fenster, sodass man wieder eine leere Oberfläche hat.
+- Der Menüpunkt *Hilfe > Bedienungsanleitung öffnen* öffnet diese Dokumentation in einem Webbrowser.
+- Der Menüpunkt *Hilfe > Schnellstartanleitung öffnen* öffnet die [[Schnellstartanleitung]] in einem Webbrowser.
+- Der Menüpunkt *Hilfe > Über LeiBIT* öffnet ein Fenster mit allgemeinen Information zum Programm, wie bspw. der Versionnummer.
