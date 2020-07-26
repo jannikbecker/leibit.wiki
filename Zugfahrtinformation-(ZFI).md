@@ -5,6 +5,7 @@ Das Fenster *Zugfahrtinformation* kann über den Menüpunkt *Fenster > Zugfahrti
 In der Tabelle werden alle Züge angezeigt, die sich im Zulauf einer Betriebsstelle befinden. Die einzelnen Spalten zeigen die folgenden Informationen:
 
 - **Btrst:** Kürzel der Betriebsstelle
+- **Gattung:** Kürzel der Zuggattung (z.B. IC, RB)
 - **ZN:** Zugnummer
 - **Ankunft:** Planmäßige Ankunftszeit
 - **Abfahrt:** Planmäßige Abfahrtszeit
@@ -20,6 +21,8 @@ In der Tabelle werden alle Züge angezeigt, die sich im Zulauf einer Betriebsste
 - **Zugstatus:** Status des Zuges in Bezug auf die aktuelle Betriebsstelle (Erklärung der einzelnen Status s.u.)
 - **Gleis:** Planmäßige Gleisnummer
 - **Abw. Gleis:** Fährt ein Zug außerplanmäßig auf einem anderen Gleis, wird hier die tatsächliche Gleisnummer angezeigt.
+- **Start:** Startbahnhof des Zuges
+- **Ziel:** Zielbahnhof des Zuges
 
 Die angezeigten Betriebsstellen lassen sich im Fenster [[Aufschaltbereich]] festlegen. Es werden alle Züge angezeigt, die sich aktuell im Stellbereich der eigenen oder einer verbundenen Simulation befinden und die jeweilige Betriebsstelle noch nicht durchfahren haben. Ein Zug verschwindet aus der Übersicht, sobald er die nächste Betriebsstelle erreicht hat oder den Stellbereich verlassen hat.
 
