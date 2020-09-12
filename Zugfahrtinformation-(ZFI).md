@@ -26,7 +26,17 @@ In der Tabelle werden alle Züge angezeigt, die sich im Zulauf einer Betriebsste
 
 Die angezeigten Betriebsstellen lassen sich im Fenster [[Aufschaltbereich]] festlegen. Es werden alle Züge angezeigt, die sich aktuell im Stellbereich der eigenen oder einer verbundenen Simulation befinden und die jeweilige Betriebsstelle noch nicht durchfahren haben. Ein Zug verschwindet aus der Übersicht, sobald er die nächste Betriebsstelle erreicht hat oder den Stellbereich verlassen hat.
 
-Das Layout der Tabelle lässt sich konfigurieren (siehe [[Anpassen des Tabellenlayouts]]). Durch Doppelklick auf eine Zeile kann das [[Zuglauf]] Fenster geöffnet werden. Wird auf die Spalte *öAno* doppelt geklickt, öffnet sich das Fenster [[örtliche Anordnungen]]. Wenn eine unbegründete Verspätung vorliegt (Spalte *Vsp* = "U") kann durch Doppelklick auf das "U" das Fenster [[Verspätungsbegründung]] geöffnet werden.
+Das Layout der Tabelle lässt sich konfigurieren (siehe [[Anpassen des Tabellenlayouts]]). Durch Doppelklick auf eine Zeile kann das [[Zuglauf]] Fenster geöffnet werden. Wird auf die Spalte *öAno* doppelt geklickt, öffnet sich das Fenster [[örtliche Anordnungen]]. Wenn eine unbegründete Verspätung vorliegt (Spalte *Vsp* = "U"), kann durch Doppelklick auf das "U" das Fenster [[Verspätungsbegründung]] geöffnet werden.
+
+Per Rechtsklick öffnet sich ein Menü, das folgende Optionen bietet:
+
+[[img/zfi_contextmenu.png]]
+
+- **Vsl. Verspätung:** Öffnet den Dialog [[Voraussichtliche Verspätung]]. Hier kann für den gewählten Zug eine voraussichtliche Verspätung eingegeben werden. Voraussetzung ist, dass der Zug nicht in der gewählten Betriebsstelle endet und diese noch nicht verlassen hat.
+- **Gleiswechsel:** Öffnet den Dialog [[Gleiswechsel]]. Dort kann ein Gleiswechsel für den gewählten Zug eingegeben werden. Der Zug darf die gewählte Betriebsstelle noch nicht erreicht haben. Diese Funktion steht für Abzweig- und Überleitstellen nicht zur Verfügung.
+- **Zuglaufdaten:** Öffnet das Fenster [[Zuglauf]].
+- **Örtliche Anweisungen:** Öffnet das Fenster [[örtliche Anordnungen]], sofern es für den gewählten Zug in der gewählten Betriebsstelle örtliche Anordnungen gibt.
+- **Verspätungsbegründung:** Falls es für den gewählten Zug unbegründete Verspätungen gibt, wird das Fenster [[Verspätungsbegründung]] geöffnet.
 
 # Zugstatus
 Die Spalte *Zugstatus* kann insgesamt vier verschiedene Status annehmen:
