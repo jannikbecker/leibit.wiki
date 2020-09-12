@@ -34,6 +34,3 @@ Die Plausibilitätsprüfung kann in den [[Einstellungen]] aktiviert oder deaktiv
 - Hat der Zug die jeweilige Betriebsstelle zu der gleichen Zeit durchfahren, zu der die Verspätung entstanden ist? Die Toleranz liegt hier bei 15 Minuten. Für die im Bahnhof B entstandene Verspätung in o.g. Beispiel bedeutet dies, dass alle Züge, die den Bahnhof B zwischen 18:59 und 19:29 passiert haben, als Verursacher infrage kommen. Ein Zug, der den Bahnhof B bereits um 18:55 Uhr durchfahren hat, würde von der Plausibilitätsprüfung als Verursacher für die Verspätung abgelehnt werden. Ein anderer Zug, der den Bahnhof B um 19:05 Uhr durchfahren hat, würde akzeptiert.
 
 Schlägt eine der Prüfungen fehl, wird die Verspätungsbegründung abgelehnt und nicht gespeichert.
-
-# Übertragung des Verspätungsgrundes an verbundene ESTW
-Damit in einer Online-Session auch die benachbarten Fdl den Verspätungsgrund in ihrem LeiBIT sehen können, besteht die Möglichkeit, diesen per *ESTWonline* an alle verbundenen Simulationen zu übertragen. Dafür muss das LeiBIT auf demselben Rechner laufen wie die Simulation selbst, da die Daten über das *ESTWonline* des Stellwerks übertragen werden. Aus diesem Grund muss diese Option in den [[Einstellungen]] explizit aktiviert werden.
