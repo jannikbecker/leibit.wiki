@@ -29,6 +29,10 @@ Um ein begonnenes Spiel zu speichern, können der Menüpunkt *Datei > Speichern*
 # Spielstände laden
 Über den Menüpunkt *Datei > Öffnen* kann ein zuvor gespeicherter Spielstand (*.leibit Datei) geöffnet werden. Alternativ kann auch der Button ![Öffnen Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/open.png) betätigt werden. Nach Auswahl einer gültigen Datei wird der gespeicherte Spielstand geladen und alle Fenster werden so angeordnet, wie sie zum Zeitpunkt des Speicherns positioniert waren.
 
+Wenn der Spielstand mit einer älteren Version von LeiBIT gespeichert wurde, erscheint eine entsprechende Warnung, weil es nach dem Laden ggf. zu fehlerhaften Darstellungen kommen kann.
+
+[[img/open_version_question.png]]
+
 # Weitere Menüpunkte
 - Mithilfe des Menüpunktes *Datei > Einstellungen* oder des Buttons ![Einstellungen Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/settings.png) werden die [[Programmeinstellungen|Einstellungen]] geöffnet.
 - Durch einen Klick auf den Menüpunkt *Datei > ESTWonline starten* oder den Button ![ESTWonline Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/estw_online.png) wird das Tool *ESTWonline* gestartet, das zur Kommunikation mit ESTWsim dient. Voraussetzung ist, dass der ESTWonline Pfad in den [[Einstellungen]] konfiguriert wurde.
