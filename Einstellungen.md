@@ -13,6 +13,8 @@ Durch die Einstellungen in dieser Rubrik lässt sich auf das Verhalten des LeiBI
 - **Kompletten Zuglauf anzeigen:** Wenn aktiv, werden im Fenster [[Zuglauf]] die Betriebsstellen aller verbundenen Stellwerke angezeigt. Ist diese Option deaktiv, werden nur die Betriebsstellen im eigenen Stellbezirk (gemäß [[Aufschaltbereich]]) angezeigt. Standard: aktiv
 - **Inaktive ESTW laden:** Stellwerke, von denen schon länger keine Daten mehr empfangen wurden, werden als inaktiv angesehen. Beim Laden von gespeicherten Spielständen können diese Stellwerke ausgelassen werden. Ist diese Option deaktiv, kann es zu Datenverlust kommen, da Züge, die sich zum Zeitpunkt des Speicherns in einem inaktiven Stellwerk befanden, nicht mehr geladen werden und die Zuglaufdaten somit verloren gehen. Standard: aktiv
 - **ESTW inaktiv nach:** Gibt an, nach wie vielen Sekunden ein Stellwerk als inaktiv angesehen wird, wenn keine Daten mehr von diesem Stellwerk empfangen werden. Standard: 30 Sekunden
+- **ZFI-Vorlaufzeit:** Vorlaufzeit für die [[Zugfahrtinformation (ZFI)]]. Standard: nicht konfiguriert
+- **ZFI-Nachlaufzeit:** Nachlaufzeit für die [[Zugfahrtinformation (ZFI)]]. Standard: 5 Minuten
 
 # Sonstiges
 - **Pfad zu ESTWonline:** Hier ist der Ordner einzutragen, in dem die ESTWonline.exe für die Datenübertragung zum LeiBIT liegt. Dies ist **nicht** der Ordner *Kommunikation* der jeweiligen Simulation, sondern ein separater Ordner, in dem die ESTWonline.exe des Typ *Leibit* liegt. In diesem Ordner liegt i.d.R. auch eine Datei *ESTWsim_Liste.ini*.
