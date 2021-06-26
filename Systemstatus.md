@@ -3,7 +3,11 @@ Das Fenster *Systemstatus* kann über den Menüpunkt *Fenster > Systemstatus* ge
 [[img/systemstatus.png]]
 
 # Geladene Stellwerke
-Im Bereich *Geladene Stellwerke* werden alle Stellwerke angezeigt, deren Züge, Fahrplandaten etc. geladen wurden. Außerdem wird die Zeit angezeigt, die das Stellwerk gerade hat. Rechts daneben kann man sehen, ob das Stellwerk aktiv oder inaktiv ist. Werden regelmäßig Daten vom Stellwerk per ESTWonline empfangen, ist das Stellwerk aktiv und ein grüner Haken wird angezeigt. Werden über einen längeren Zeitraum (in den [[Einstellungen]] konfigurierbar) keine Daten von einem Stellwerk empfangen, wird es als inaktiv gekennzeichnet und ein gelbes Warndreieck wird angezeigt.
+Im Bereich *Geladene Stellwerke* werden alle Stellwerke angezeigt, deren Züge, Fahrplandaten etc. geladen wurden. Außerdem wird die Zeit angezeigt, die das Stellwerk gerade hat. Rechts daneben wird der Status des Stellwerks angezeigt. Es können drei verschiedene Status angezeigt werden:
+
+- Der grüne Haken (![ESTW aktiv](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/ok.png)) zeigt an, dass regelmäßig Daten vom Stellwerk per ESTWonline empfangen werden.
+- Ein grauer Haken (![ESTW ohne Fahrplan aktiv](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/ok_gray.png)) bedeutet, dass regelmäßig Daten vom Stellwerk per ESTWonline empfangen werden, aber in den [[Einstellungen]] kein Pfad zur Simulation hinterlegt ist. Damit kann die aktuelle Betriebsstelle zwar angezeigt werden, aber es liegen keine Fahrplandaten vor und es können keine Verspätungen berechnet werden.
+- Das gelbe Warndreieck (![ESTW inaktiv](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/warning.png)) signalisiert, dass über einen längeren Zeitraum (in den [[Einstellungen]] konfigurierbar) keine Daten mehr von einem Stellwerk empfangen wurden.
 
 # Züge
 Der Bereich *Züge* ist nach dem Öffnen des Fensters zunächst zugeklappt und stellt alle Züge dar, die gerade in der Simulation vorhanden sind oder den Stellbereich in der letzten Zeit durchfahren haben. Wird dieser Bereich aufgeklappt, vergrößert sich das Fenster und eine tabellarische Übersicht der Züge wird sichtbar.
