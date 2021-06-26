@@ -51,6 +51,7 @@ Per Rechtsklick öffnet sich ein Menü, das folgende Optionen bietet:
 - **Örtliche Anweisungen:** Öffnet das Fenster [[örtliche Anordnungen]], sofern es für den gewählten Zug in der gewählten Betriebsstelle örtliche Anordnungen gibt.
 - **Zugbildung:** Öffnet das Fenster [[Zugbildung]], sofern für den gewählten Zug Zugbildungsdaten vorhanden sind.
 - **Verspätungsbegründung:** Falls es für den gewählten Zug unbegründete Verspätungen gibt, wird das Fenster [[Verspätungsbegründung]] geöffnet.
+- **Drucken:** Möglichkeit, die ZFI-Tabelle auszudrucken.
 
 # Zugstatus
 Die Spalte *Zugstatus* kann folgende Status annehmen:

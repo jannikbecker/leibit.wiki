@@ -16,3 +16,5 @@ Die BFO ist eine tabellarische Darstellung der Fahrpläne aller Züge in einer B
 - **Bemerkungen:** Bemerkungen zu dem Zug für die jeweilige Betriebsstelle, z.B. in welche Richtung er fahren soll
 
 Das Layout der Tabelle lässt sich konfigurieren (siehe [[Anpassen des Tabellenlayouts]]). Durch Doppelklick auf eine Zeile kann das [[Zuglauf]] Fenster geöffnet werden.
+
+Per Rechtsklick öffnet sich ein Menü, in dem die Möglichkeit besteht, die BFO auszudrucken.
