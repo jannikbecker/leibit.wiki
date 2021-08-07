@@ -45,4 +45,4 @@ Wenn der Spielstand mit einer älteren Version von LeiBIT gespeichert wurde, ers
 - Der Menüpunkt *Fenster > Alle Fenster schließen* schließt alle geöffneten Fenster, sodass man wieder eine leere Oberfläche hat.
 - Der Menüpunkt *Hilfe > Bedienungsanleitung öffnen* öffnet diese Dokumentation in einem Webbrowser.
 - Der Menüpunkt *Hilfe > Schnellstartanleitung öffnen* öffnet die [[Schnellstartanleitung]] in einem Webbrowser.
-- Der Menüpunkt *Hilfe > Über LeiBIT* öffnet ein Fenster mit allgemeinen Information zum Programm, wie bspw. der Versionsnummer.
+- Der Menüpunkt *Hilfe > Über LeiBIT* öffnet ein Fenster mit allgemeinen Information zum Programm, wie bspw. der Versionsnummer. Hier kann auch manuell nach Updates gesucht werden und diese installiert werden (siehe [[Installation von Updates]]).
