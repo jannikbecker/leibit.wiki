@@ -14,6 +14,7 @@ Folgende Fenster stehen aktuell zur Verfügung. Für eine Detailbeschreibung bit
 - [[Zugfahrtinformation (ZFI)]]
 - [[Bahnhofsfahrordnung (BFO)]]
 - [[Zuglauf]]
+- [[Fahrgastinformation]]
 - [[Örtliche Anordnungen]]
 - [[Verspätungsbegründung]]
 - [[Aufschaltbereich]]
@@ -40,6 +41,7 @@ Wenn der Spielstand mit einer älteren Version von LeiBIT gespeichert wurde, ers
 - Über den Menüpunkt *Fenster > Zugfahrtinformation (ZFI)* oder den Button ![ZFI Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/zfi.png) wird das Fenster [[Zugfahrtinformation (ZFI)]] geöffnet. Auch hier muss bereits ein Bereich geladen sein.
 - Die [[Bahnhofsfahrordnung (BFO)]] lässt sich über den Menüpunkt *Fenster > Bahnhofsfahrordnung (BFO)* oder den Button ![BFO Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/bfo.png) öffnen. Dabei muss ausgewählt werden, für welchen Bahnhof die BFO geöffnet werden soll. Es stehen alle Bahnhöfe zur Auswahl, die im Fenster [[Aufschaltbereich]] gewählt wurden.
 - Um sich den [[Zuglauf]] eines Zuges ansehen zu können, kann der Button ![Zuglauf Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/train_schedule.png) betätigt werden. Anschließend kann die Zugnummer eingegeben werden, für die man sich den Zuglauf ansehen möchte.
+- Durch Klick auf den Menüpunkt *Fenster > Fahrgastinformation* öffnet sich ein neues Fenster [[Fahrgastinformation]].
 - Über den Menüpunkt *Fenster > Systemstatus* wird das Fenster [[Systemstatus]] geöffnet.
 - Der Menüpunkt *Fenster > Layout speichern* speichert die Layoutinformationen aller geöffneten Fenster. Dazu gehören Spaltenbreiten, die Reihenfolge und Sortierung von Spalten sowie ggf. Gruppierungen. Gegenwärtig betrifft dies die Fenster [[Zugfahrtinformation (ZFI)]], [[Bahnhofsfahrordnung (BFO)]] sowie [[Systemstatus]]. Werden diese Fenster geschlossen und erneut geöffnet, sieht das Layout genauso aus wie vorher. Weitere Details [[hier|Anpassen des Tabellenlayouts]].
 - Der Menüpunkt *Fenster > Alle Fenster schließen* schließt alle geöffneten Fenster, sodass man wieder eine leere Oberfläche hat.
