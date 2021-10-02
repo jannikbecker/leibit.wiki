@@ -1,4 +1,4 @@
-Das Fenster *Zugfahrtinformation* kann über den Menüpunkt *Fenster > Zugfahrtinformation (ZFI)* oder durch Klick auf den Button ![ZFI Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/zfi.png) geöffnet werden.
+Das Fenster *Zugfahrtinformation* kann über den Menüpunkt *Fenster > Zugfahrtinformation (ZFI)* oder durch Klick auf den Button ![ZFI Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/Light/zfi.png) geöffnet werden.
 
 [[img/zfi.png]]
 

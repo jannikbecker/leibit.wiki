@@ -1,4 +1,4 @@
-Das Fenster *Bahnhofsfahrordnung* kann über den Menüpunkt *Fenster > Bahnhofsfahrordnung (BFO)* oder durch Klick auf den Button ![BFO Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/bfo.png) geöffnet werden. Es ist jeweils eine Betriebsstelle auszuwählen, für die die BFO angezeigt werden soll.
+Das Fenster *Bahnhofsfahrordnung* kann über den Menüpunkt *Fenster > Bahnhofsfahrordnung (BFO)* oder durch Klick auf den Button ![BFO Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/Light/bfo.png) geöffnet werden. Es ist jeweils eine Betriebsstelle auszuwählen, für die die BFO angezeigt werden soll.
 
 [[img/bfo.png]]
 

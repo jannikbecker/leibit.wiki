@@ -1,4 +1,4 @@
-Das Fenster *Einstellungen* kann über den Menüpunkt *Datei > Einstellungen* oder über den Button ![Einstellungen Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/settings.png) geöffnet werden.
+Das Fenster *Einstellungen* kann über den Menüpunkt *Datei > Einstellungen* oder über den Button ![Einstellungen Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/Light/settings.png) geöffnet werden.
 
 [[img/settings.png]]
 
@@ -18,5 +18,6 @@ Durch die Einstellungen in dieser Rubrik lässt sich auf das Verhalten des LeiBI
 
 # Sonstiges
 - **Pfad zu ESTWonline:** Hier ist der Ordner einzutragen, in dem die ESTWonline.exe für die Datenübertragung zum LeiBIT liegt. Dies ist **nicht** der Ordner *Kommunikation* der jeweiligen Simulation, sondern ein separater Ordner, in dem die ESTWonline.exe des Typ *Leibit* liegt. In diesem Ordner liegt i.d.R. auch eine Datei *ESTWsim_Liste.ini*.
-- **Farbe der Fenster:** Hier kann die Farbe für den Rahmen der Fenster festgelegt werden. Eine Änderung dieser Einstellung wird nur für neue Fenster wirksam, d.h. bereits geöffnete Fenster behalten zunächst ihre Farbe, bis sie geschlossen und neu geöffnet werden.
+- **Farbschema:** Das LeiBIT unterstützt neben dem standmäßig eingestellten hellen Farbschema auch ein dunkles Farbschema, bei dem sämtliche Farben in dunklen Farbtönen gehalten sind.
+- **Farbe der Fenster:** Hier kann die Farbe für den Rahmen der Fenster festgelegt werden.
 - **Updates:** Ist der Haken "Automatisch nach Updates suchen" gesetzt, prüft das LeiBIT bei jedem Programmstart, ob eine neuere Version verfügbar ist. Wenn dem so ist, wird dem Nutzer die Frage gestellt, ob die neue Version installiert werden soll. Ist der Haken "Updates automatisch installieren" gesetzt, erscheint die Frage nicht und neue Versionen werden immer sofort installiert. Weitere Informationen zum Updateprozess sind hier beschrieben: [[Installation von Updates]]

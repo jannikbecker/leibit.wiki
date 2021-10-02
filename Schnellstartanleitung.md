@@ -9,7 +9,7 @@ Nachdem alle Pfade korrekt gesetzt wurden, muss ESTWonline gestartet werden. Auc
 # Neues Spiel beginnen
 [[img/new.png]]
 
-Über den Menüpunkt *Datei > Neu* kann ein neuer Spielstand erzeugt werden. Alternativ kann auch der Button ![Neu Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/new.png) betätigt werden. Beim Starten eines neuen Spiels muss immer der jeweilige Bereich angegeben werden. Simuliert man bspw. gerade eine Schicht in Bremen Hbf, sollte der Bereich *Norddeutschland* ausgewählt werden.
+Über den Menüpunkt *Datei > Neu* kann ein neuer Spielstand erzeugt werden. Alternativ kann auch der Button ![Neu Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/Light/new.png) betätigt werden. Beim Starten eines neuen Spiels muss immer der jeweilige Bereich angegeben werden. Simuliert man bspw. gerade eine Schicht in Bremen Hbf, sollte der Bereich *Norddeutschland* ausgewählt werden.
 
 # Aufschaltbereich wählen
 [[img/aufschaltbereich.png]]
