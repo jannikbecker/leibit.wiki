@@ -12,6 +12,14 @@ Der kleine Zugzielanzeiger ist eine Anzeigetafel, die in der Realität auf Bahns
 
 Der große Zugzielanzeiger findet sich in der Realität auf Bahnsteigen großer Bahnhöfe. Er zeigt die gleichen Informationen wie der kleine Zugzielanzeiger an. Zusätzlich werden im unteren Bereich bis zu zwei Folgezüge angezeigt.
 
+# Zugzielanzeiger S-Bahn
+
+[[img/countdown_display_preview.png]]
+
+[[img/countdown_display.png]]
+
+In S-Bahn-Systemen wird auf Zugzielanzeigern i.d.R. nicht die planmäßige Abfahrtszeit angezeigt, sondern die verbleibende Zeit bis zur Abfahrt des Zuges. Auf diesem Typ von Anzeige werden die nächsten drei Züge mit Linie, Zielbahnhof sowie der verbleibenden Zeit angezeigt. Sobald ein Zug am Bahnsteig steht, wechselt die Anzeige die Darstellung und zeigt nur noch diesen Zug an. Ist ein Zug noch nicht im Stellbereich, wird statt der verbleibenden Minuten die planmäßige Abfahrtszeit angezeigt.
+
 # Abfahrtstafel klein
 
 [[img/departure_board_small.png]]
