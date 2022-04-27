@@ -10,7 +10,9 @@ Im laufenden Betrieb kann das dann bspw. so aussehen:
 
 [[img/overview_windows.png]]
 
-Folgende Fenster stehen aktuell zur Verfügung. Für eine Detailbeschreibung bitte auf das jeweilige Fenster klicken.
+Jedes Fenster kann durch einen Klick auf den Button ![Schließen Button](https://github.com/jannikbecker/leibit/tree/master/Leibit.Controls.WPF/Resources/Images/close_black.png) in der oberen rechten Ecke geschlossen werden. Durch einen Klick auf den Button ![Lösen Button](https://github.com/jannikbecker/leibit/tree/master/Leibit.Controls.WPF/Resources/Images/dock_out_black.png) kann ein Fenster aus dem Hauptfenster herausgelöst werden und beliebig angeordnet werden.
+
+Folgende Fenster können aus dem Hauptmenü heraus geöffnet werden. Für eine Detailbeschreibung bitte auf das jeweilige Fenster klicken.
 - [[Zugfahrtinformation (ZFI)]]
 - [[Bahnhofsfahrordnung (BFO)]]
 - [[Zuglauf]]
