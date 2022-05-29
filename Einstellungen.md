@@ -5,6 +5,8 @@ Das Fenster *Einstellungen* kann über den Menüpunkt *Datei > Einstellungen* od
 # Pfade
 In dieser Rubrik werden die Pfade zu den Installationsverzeichnissen der jeweiligen ESTWsim angegeben, d.h. der Ordner, in dem die estw_sim.exe liegt. Die Pfade können entweder manuell eingegeben werden oder durch Klick auf den ... Button in einem Dialog ausgewählt werden. Zur besseren Übersichtlichkeit sind die Stellwerke nach Bereichen gruppiert, die sich auf- und zuklappen lassen.
 
+Durch Klick auf den Button "Pfade ermitteln" können die Pfade automatisch ermittelt werden. Voraussetzung dafür ist eine ESTWsim Installation ab Version 7.0.
+
 # Programmverhalten
 Durch die Einstellungen in dieser Rubrik lässt sich auf das Verhalten des LeiBIT in bestimmten Situationen Einfluss nehmen.
 
