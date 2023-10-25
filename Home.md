@@ -46,6 +46,7 @@ Wenn der Spielstand mit einer älteren Version von LeiBIT gespeichert wurde, ers
 - Um sich den [[Zuglauf]] eines Zuges ansehen zu können, kann der Button ![Zuglauf Button](https://raw.githubusercontent.com/jannikbecker/leibit/master/Leibit.Client.WPF/Resources/Images/Light/train_schedule.png) betätigt werden. Anschließend kann die Zugnummer eingegeben werden, für die man sich den Zuglauf ansehen möchte.
 - Durch Klick auf den Menüpunkt *Fenster > Fahrgastinformation* öffnet sich ein neues Fenster [[Fahrgastinformation]].
 - Über den Menüpunkt *Fenster > Systemstatus* wird das Fenster [[Systemstatus]] geöffnet.
+- Bei Klick auf den Menüpunkt *Fenster > Erinnerungen* wird der Dialog [[Erinnerungen]] aufgerufen, in dem alle aufgelaufenen Erinnerungen angezeigt werden.
 - Der Menüpunkt *Fenster > Layout speichern* speichert die Layoutinformationen aller geöffneten Fenster. Dazu gehören Spaltenbreiten, die Reihenfolge und Sortierung von Spalten sowie ggf. Gruppierungen. Gegenwärtig betrifft dies die Fenster [[Zugfahrtinformation (ZFI)]], [[Bahnhofsfahrordnung (BFO)]] sowie [[Systemstatus]]. Werden diese Fenster geschlossen und erneut geöffnet, sieht das Layout genauso aus wie vorher. Weitere Details [[hier|Anpassen des Tabellenlayouts]].
 - Der Menüpunkt *Fenster > Alle Fenster schließen* schließt alle geöffneten Fenster, sodass man wieder eine leere Oberfläche hat.
 - Der Menüpunkt *Hilfe > Bedienungsanleitung öffnen* öffnet diese Dokumentation in einem Webbrowser.
