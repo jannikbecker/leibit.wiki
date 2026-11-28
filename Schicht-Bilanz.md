@@ -42,7 +42,7 @@ $$
 # Zeitlicher Verlauf
 Der zeitliche Verlauf zeigt in Form eines Liniendiagramms der Verlauf von Zuganzahl, Gesamtverspätung sowie Pünktlichkeitsquote während der Simulationsdauer. Die einzelnen Linien können über die Checkboxen oberhalb des Diagramms ein- oder ausgeblendet werden. Die Skalierung kann zwischen 5 und 60 Minuten eingestellt werden und steuert die Zeiteinteilung des Diagramms; der Standardwert sind 15 Minuten.
 - Anzahl Züge: Anzahl der Züge im Stellbereich in dem jeweiligen Zeitraum
-- Gesamtverspätung: Summe aller Verspätungen in dem jeweiligen Zeitraum. Jeder Zug fließt dabei nur ein Mal in die Berechnung ein. Dazu wird pro Zug die Durchschnittsverspätung in dem betrachteten Zeitraum berechnet und die Durchschnittsverspätungen dann aufsummiert.
+- Gesamtverspätung: Summe aller Verspätungen in dem jeweiligen Zeitraum. Jeder Zug fließt dabei nur ein Mal in die Berechnung ein. Dazu wird pro Zug die Durchschnittsverspätung in dem betrachteten Zeitraum berechnet und die Durchschnittsverspätungen dann aufsummiert. Züge, die vor Plan unterwegs sind, fließen nicht in diese Zahl ein.
 - Pünktlichkeit: Pünktlichkeitsquote in dem betrachteten Zeitraum (Anteil der pünktlichen und vor Plan verkehrenden Züge an der Gesamtzahl der Züge)
 
 # Züge mit größter Verspätung
