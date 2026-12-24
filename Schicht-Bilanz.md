@@ -14,10 +14,13 @@ Im oberen Bereich werden einige Kennzahlen dargestellt.
     - ... verspätet waren/sind ($n_{\text{verspätet}}$, rot, Verspätung > +10 min)
 
     Die Verspätung eines Zuges entspricht dabei seiner Ausgangsverspätung $V_{aus}$ (s.u.). Die genauen Anzahlen und Anteile können per Tooltip auf dem Diagramm angezeigt werden. Hinter dem Diagramm wird die Pünktlichkeitsquote angezeigt, die den Anteil der pünktlichen und vor Plan verkehrenden Züge an der Gesamtzahl der Züge angibt.
+
 $$
 \text{Pünktlichkeitsquote} = \frac{n_{\text{vor Plan}} + n_{\text{pünktlich}}}{n}
 $$
+
 - Verspätung ab-/aufgebaut und Verspätungsbilanz: Für jeden Zug wird die Verspätungsdifferenz $\Delta_{Zug}$ aus Ausgangsverspätung $V_{aus}$ und Eingangsverspätung $V_{ein}$ berechnet. Die Eingangsverspätung ist die Verspätung, mit der ein Zug in den Stellbereich eingefahren ist, d.h. die Ankunftsverspätung an der ersten Betriebsstelle innerhalb den gewählten Stellbereichs; bei beginnenden Zügen ist sie stets 0 oder die Ankunftsverspätung der Vorleistung. Die Ausgangsverspätung ist die Verspätung, mit der ein Zug den Stellbereich verlassen hat, d.h. die Abfahrtsverspätung der letzten Betriebsstelle, bevor der Zug den Stellbereich verlassen hat; bei endenden Zügen die Ankunftsverspätung am Zielbahnhof; bei Zügen, die aktuell noch im Stellbereich unterwegs sind, die aktuelle Verspätung. Die abgebaute Verspätung ist nun die Summe aller negativen $\Delta_{Zug}$, die aufgebaute Verspätung die Summe aller positiven $\Delta_{Zug}$. Die Verspätungsbilanz ist die Summe der $\Delta_{Zug}$ aller Züge. Sie gibt an, wie viele Verspätungsminuten insgesamt auf- bzw. abgebaut wurden.
+
 $$
 V_{ein} = \begin{cases}
 0 & \text{falls Zug im Stellbereich beginnt und keine Vorleistung existiert}\\
@@ -25,6 +28,7 @@ V_{ein} = \begin{cases}
 \text{Ankunftsverspätung an erster Betriebsstelle im Stellbereich} & \text{sonst}
 \end{cases}
 $$
+
 $$
 V_{aus} = \begin{cases}
 \text{Abfahrtsverspätung an letzter Betriebsstelle im Stellbereich} & \text{falls Zug den Stellbereich verlassen hat}\\
@@ -32,9 +36,11 @@ V_{aus} = \begin{cases}
 \text{Aktuelle Verspätung} & \text{falls Zug noch im Stellbereich unterwegs}
 \end{cases}
 $$
+
 $$
 \Delta_{Zug} = \text{max}(0, V_{aus}) - \text{max}(0, V_{ein})
 $$
+
 $$
 \text{Verspätungsbilanz} = \sum_{Züge} \Delta_{Zug}
 $$

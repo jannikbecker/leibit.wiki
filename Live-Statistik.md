@@ -10,9 +10,11 @@ Die Live-Statistik gibt einen Überblick über das aktuelle Betriebsgeschehen im
 Für jede dieser 3 Kategorien werden folgende Zahlen angezeigt:
 - Anzahl Züge: Anzahl aller Züge, die sich aktuell im Stellbereich befinden ($n$)
 - Gesamtverspätung: Summe der Verspätungen aller Züge. Züge, die vor Plan unterwegs sind, fließen nicht in diese Zahl ein.
+
 $$
 \text{Gesamtverspätung} = \sum_{Züge} \text{max}(0, V_{Zug})
 $$
+
 - Pünktlichkeit: Darstellung der Anzahl der Züge, die...
     - ... vor Plan unterwegs sind ($n_{\text{vor Plan}}$, blau, Verspätung < -5 min)
     - ... pünktlich sind ($n_{\text{pünktlich}}$, grün, Verspätung zwischen -5 und +5 min)
@@ -20,7 +22,9 @@ $$
     - ... verspätet sind ($n_{\text{verspätet}}$, rot, Verspätung > +10 min)
 
     Die genauen Anzahlen und Anteile können per Tooltip auf dem Diagramm angezeigt werden. Hinter dem Diagramm wird die Pünktlichkeitsquote angezeigt, die den Anteil der pünktlichen und vor Plan verkehrenden Züge an der Gesamtzahl der Züge angibt.
+
 $$
 \text{Pünktlichkeitsquote} = \frac{n_{\text{vor Plan}} + n_{\text{pünktlich}}}{n}
 $$
+
 - Größte Verspätung: Hier wird der Zug mit der aktuell größten Verspätung angezeigt. Durch einen Klick auf die Zugnummer öffnet sich der [[Zuglauf]].
